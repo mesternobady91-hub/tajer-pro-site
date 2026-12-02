@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>سياسة الخصوصية | Privacy Policy — Tajer Pro</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --text:#f8fafc; --muted:#cbd5e1; --border:#334155; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 26px; margin-bottom: 20px; }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    h2 { color: #93c5fd; font-size: 19px; margin-top: 22px; }
+    p, li { color: var(--muted); }
+    code { background: #0f172a; padding: 2px 6px; border-radius: 6px; color: #e2e8f0; }
+    a { color: #93c5fd; }
+    .en { direction: ltr; text-align: left; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>سياسة الخصوصية — تاجر برو (Tajer Pro)</h1>
+      <p>آخر تحديث: ديسمبر 2026 | <a href="./index.html">العودة للرئيسية</a></p>
+
+      <h2>1. طبيعة التطبيق والبيانات المحلية</h2>
+      <p>
+        يعمل تطبيق <strong>تاجر برو (Tajer Pro)</strong> محلياً على جهاز المستخدم (Windows / Android).
+        تُخزَّن جميع بيانات المتجر (المنتجات، الفواتير، العملاء، الحسابات) على جهازك فقط ولا يمتلك المطور أي خوادم
+        خارجية للاطلاع على بياناتك التجارية أو جمعها.
+      </p>
+
+      <h2>2. استخدام بيانات حساب Google وGoogle Drive</h2>
+      <p>عند اختيار المستخدم ربط حساب Google Drive للنسخ الاحتياطي، يطلب التطبيق فقط الصلاحيات التالية:</p>
+      <ul>
+        <li>معلومات الحساب الأساسية (<code>openid</code>، <code>email</code>، <code>profile</code>) لعرض اسم وبريد الحساب المرتبط داخل شاشة النسخ الاحتياطي.</li>
+        <li>صلاحية <code>https://www.googleapis.com/auth/drive.file</code> حصراً، والتي تمنح التطبيق وصولاً محدوداً فقط لإنشاء مجلد <code>Tajer Pro Backups</code> ورفع وعرض وتنزيل وحذف ملفات النسخ الاحتياطي التي أنشأها التطبيق نفسه.</li>
+        <li>لا يقرأ التطبيق ولا يعدّل ولا يحذف أي ملفات أخرى مخزّنة في حساب Google Drive الخاص بالمستخدم.</li>
+      </ul>
+
+      <h2>3. تخزين الرموز وحماية البيانات</h2>
+      <ul>
+        <li>تُحفظ رموز الدخول (OAuth tokens) مشفّرة محلياً على جهاز المستخدم بخوارزمية <code>AES-256-GCM</code> ولا تُرسل لأي جهة خارجية.</li>
+        <li>يدعم التطبيق تشفير ملفات النسخ الاحتياطي محلياً بخوارزمية <code>AES-256-GCM</code> (<code>.pgbak</code>) قبل رفعها إلى Google Drive.</li>
+        <li>لا نبيع ولا نشارك ولا ننقل أي بيانات لمستخدمي Google إلى أي طرف ثالث أو لأغراض إعلانية أو تدريب نماذج ذكاء اصطناعي.</li>
+      </ul>
+
+      <h2>4. إلغاء الربط وحذف البيانات</h2>
+      <p>
+        يمكن للمستخدم في أي وقت الضغط على <strong>"فصل الحساب"</strong> داخل شاشة النسخ الاحتياطي في تاجر برو
+        لإلغاء التفويض وحذف الجلسة المحلية فوراً، أو إلغاء الصلاحية من إعدادات حساب Google عبر:
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>،
+        كما يمكنه حذف مجلد <code>Tajer Pro Backups</code> من Google Drive مباشرةً في أي وقت.
+      </p>
+    </div>
+
+    <div class="card en">
+      <h1>Privacy Policy — Tajer Pro</h1>
+      <p>Last updated: December 2026 | <a href="./index.html">Back to Home</a></p>
+
+      <h2>1. Local-First Data Storage</h2>
+      <p>
+        <strong>Tajer Pro</strong> operates locally on the user's device (Windows and Android). Store records
+        (products, invoices, customers, accounting ledgers) are stored directly on the user's device. Tajer Pro
+        does not operate backend servers that collect or access your store data.
+      </p>
+
+      <h2>2. Google Account &amp; Google Drive Data Access</h2>
+      <p>If you choose to sign in with Google for cloud backups, Tajer Pro requests only:</p>
+      <ul>
+        <li>Basic profile information (<code>openid</code>, <code>email</code>, <code>profile</code>) solely to display the connected Google account in the backup settings screen.</li>
+        <li>The non-sensitive <code>https://www.googleapis.com/auth/drive.file</code> scope, strictly limited to creating the <code>Tajer Pro Backups</code> folder and uploading, listing, downloading, or deleting backup files created by Tajer Pro itself.</li>
+        <li>Tajer Pro never accesses, reads, modifies, or deletes any other files or folders in your Google Drive.</li>
+      </ul>
+
+      <h2>3. Security, Retention, and Limited Use Disclosure</h2>
+      <ul>
+        <li>OAuth tokens are encrypted locally on your device using <code>AES-256-GCM</code> and are never transmitted to any third party.</li>
+        <li>Users may optionally encrypt backup files locally using <code>AES-256-GCM</code> (<code>.pgbak</code>) prior to upload.</li>
+        <li>Tajer Pro's use and transfer of information received from Google APIs adheres to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+          including the Limited Use requirements. We do not sell, rent, share, or use Google user data for advertising or AI/ML model training.</li>
+      </ul>
+
+      <h2>4. Revoking Access &amp; Deleting Data</h2>
+      <p>
+        You may disconnect Google Drive at any time from inside Tajer Pro's Backup screen (which revokes tokens and
+        clears local credentials) or via <a href="https://myaccount.google.com/permissions">Google Account Permissions</a>.
+        You may delete your backup files in the <code>Tajer Pro Backups</code> folder directly in Google Drive at any time.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>For privacy questions or support, contact: <a href="mailto:pftofanalaqsa@gmail.com">pftofanalaqsa@gmail.com</a></p>
+    </div>
+  </div>
+</body>
+</html>
